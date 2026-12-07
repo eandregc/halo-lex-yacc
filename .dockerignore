@@ -1,0 +1,9 @@
+build/
+spartan
+*.docx
+*.pdf
+*.zip
+.git
+.gitignore
+figuras/
+README.md

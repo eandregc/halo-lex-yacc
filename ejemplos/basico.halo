@@ -1,0 +1,13 @@
+# Ejemplo minimo: un duelo de dos spartans y la ficha del ganador.
+partida "Duelo 1 contra 1" mapa "Haven";
+meta 30;
+
+spartan Jefe "Sierra117" equipo rojo;
+spartan Hoya "AnthonyH"  equipo azul;
+
+baja Jefe Hoya arma "Rifle de batalla" cabeza;
+baja Hoya Jefe arma "Escopeta";
+baja Jefe Hoya arma "Magnum";
+
+ficha Jefe;
+marcador;

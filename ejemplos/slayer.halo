@@ -1,0 +1,66 @@
+# Partida completa 4 contra 4: configuracion, bajas, reglas y marcador final.
+partida "Infinity Slayer" mapa "Haven";
+meta 200;
+
+puntos baja 10;
+puntos asistencia 5;
+puntos cabeza 5;
+
+spartan Jefe    "Sierra117"    equipo rojo;
+spartan Palmer  "CmdrPalmer"   equipo rojo;
+spartan Thorne  "GabeThorne"   equipo rojo;
+spartan Grant   "TedraG"       equipo rojo;
+
+spartan DeMarco "MajesticLead" equipo azul;
+spartan Hoya    "AnthonyH"     equipo azul;
+spartan Madsen  "MadsenSnipes" equipo azul;
+spartan Novato  "Recluta042"   equipo azul;
+
+# --- Primer tiempo ---
+baja Jefe    Novato  arma "Rifle de batalla" cabeza;
+baja Madsen  Grant   arma "Rifle de francotirador" cabeza;
+baja Jefe    Hoya    arma "Rifle de batalla" asiste Palmer;
+baja Palmer  Madsen  arma "Magnum" cabeza;
+baja DeMarco Thorne  arma "DMR" asiste Hoya;
+baja Jefe    DeMarco arma "Granada de fragmentación";
+baja Hoya    Palmer  arma "Escopeta";
+baja Jefe    Novato  arma "Rifle de asalto" asiste Thorne;
+baja Thorne  Hoya    arma "Espada de energía";
+baja Jefe    Madsen  arma "Rifle de batalla" cabeza;
+
+mostrar "--- Marcador al medio tiempo ---";
+marcador;
+
+ventaja = puntos(rojo) - puntos(azul);
+si (ventaja >= 50) {
+    mostrar "El equipo rojo domina la partida. Ventaja:", ventaja;
+} sino {
+    mostrar "La partida sigue cerrada. Ventaja roja:", ventaja;
+}
+
+# --- Segundo tiempo ---
+baja Madsen  Jefe    arma "Rifle de francotirador" cabeza;
+baja DeMarco Palmer  arma "DMR" cabeza asiste Novato;
+baja Grant   DeMarco arma "Rifle de luz" asiste Thorne;
+baja Jefe    Madsen  arma "Magnum" cabeza;
+baja Novato  Grant   arma "Pistola de plasma";
+baja Thorne  Novato  arma "Espada de energía";
+baja Palmer  Hoya    arma "Magnum" asiste Jefe;
+baja Jefe    DeMarco arma "Lanzacohetes";
+baja Grant   Madsen  arma "Rifle de luz" cabeza;
+baja Palmer  Novato  arma "Magnum" cabeza;
+baja Jefe    Hoya    arma "Rifle de batalla" asiste Grant;
+
+ficha Jefe;
+ficha Madsen;
+marcador;
+
+# --- Reglas para el resumen ---
+si (kda(Jefe) >= 3 y racha(Jefe) >= 5) {
+    mostrar "MVP de la partida: Jefe, con KDA de", kda(Jefe);
+}
+si (bajas(Novato) < muertes(Novato)) {
+    mostrar "Novato termino en negativo. Diferencia:", bajas(Novato) - muertes(Novato);
+}
+promedio = (bajas(Jefe) + bajas(Palmer) + bajas(Thorne) + bajas(Grant)) / 4;
+mostrar "Promedio de bajas del equipo rojo:", promedio;

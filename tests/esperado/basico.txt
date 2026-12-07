@@ -1,0 +1,39 @@
+==============================================================
+ FICHA DE SPARTAN
+ Partida:  Duelo 1 contra 1
+ Mapa:     Haven
+--------------------------------------------------------------
+ Spartan:  Jefe  "Sierra117"
+ Equipo:   ROJO
+--------------------------------------------------------------
+   Bajas                          2   (1 a la cabeza)
+   Muertes                        1
+   Asistencias                    0
+   KDA                         2.00
+   Mejor racha                    1
+   Puntos                        25
+ ARMAS
+   Rifle de batalla               1
+   Magnum                         1
+ MEDALLAS
+   (ninguna)
+==============================================================
+
+==============================================================
+ MARCADOR
+ Partida:  Duelo 1 contra 1
+ Mapa:     Haven
+ Meta:     30 puntos
+--------------------------------------------------------------
+ EQUIPO ROJO                                 Puntos:       25
+   Spartan  Gamertag                B    M    A    KDA    Pts
+   Jefe     Sierra117               2    1    0   2.00     25
+--------------------------------------------------------------
+ EQUIPO AZUL                                 Puntos:       10
+   Spartan  Gamertag                B    M    A    KDA    Pts
+   Hoya     AnthonyH                1    2    0   0.50     10
+--------------------------------------------------------------
+ Partida en curso: va ganando el equipo ROJO por 15 puntos
+==============================================================
+
+codigo de salida: 0

@@ -1,0 +1,98 @@
+>> Medalla para Jefe: Killing Spree (5 bajas seguidas)
+--- Marcador al medio tiempo ---
+==============================================================
+ MARCADOR
+ Partida:  Infinity Slayer
+ Mapa:     Haven
+ Meta:     200 puntos
+--------------------------------------------------------------
+ EQUIPO ROJO                                 Puntos:       95
+   Spartan  Gamertag                B    M    A    KDA    Pts
+   Jefe     Sierra117               5    0    0   5.00     60
+   Palmer   CmdrPalmer              1    1    1   2.00     20
+   Thorne   GabeThorne              1    1    1   2.00     15
+   Grant    TedraG                  0    1    0   0.00      0
+--------------------------------------------------------------
+ EQUIPO AZUL                                 Puntos:       40
+   Spartan  Gamertag                B    M    A    KDA    Pts
+   Hoya     AnthonyH                1    2    1   1.00     15
+   Madsen   MadsenSnipes            1    2    0   0.50     15
+   DeMarco  MajesticLead            1    1    0   1.00     10
+   Novato   Recluta042              0    2    0   0.00      0
+--------------------------------------------------------------
+ Partida en curso: va ganando el equipo ROJO por 55 puntos
+==============================================================
+
+El equipo rojo domina la partida. Ventaja: 55.00
+>> Fin de la partida: el equipo ROJO alcanzo la meta de 200 puntos
+==============================================================
+ FICHA DE SPARTAN
+ Partida:  Infinity Slayer
+ Mapa:     Haven
+--------------------------------------------------------------
+ Spartan:  Jefe  "Sierra117"
+ Equipo:   ROJO
+--------------------------------------------------------------
+   Bajas                          8   (3 a la cabeza)
+   Muertes                        1
+   Asistencias                    1
+   KDA                         9.00
+   Mejor racha                    5
+   Puntos                       100
+ ARMAS
+   Rifle de batalla               4
+   Granada de fragmentación       1
+   Rifle de asalto                1
+   Magnum                         1
+   Lanzacohetes                   1
+ MEDALLAS
+   Killing Spree (5 bajas seguidas)
+==============================================================
+
+==============================================================
+ FICHA DE SPARTAN
+ Partida:  Infinity Slayer
+ Mapa:     Haven
+--------------------------------------------------------------
+ Spartan:  Madsen  "MadsenSnipes"
+ Equipo:   AZUL
+--------------------------------------------------------------
+   Bajas                          2   (2 a la cabeza)
+   Muertes                        4
+   Asistencias                    0
+   KDA                         0.50
+   Mejor racha                    1
+   Puntos                        30
+ ARMAS
+   Rifle de francotirador         2
+ MEDALLAS
+   (ninguna)
+==============================================================
+
+==============================================================
+ MARCADOR
+ Partida:  Infinity Slayer
+ Mapa:     Haven
+ Meta:     200 puntos
+--------------------------------------------------------------
+ EQUIPO ROJO                                 Puntos:      205
+   Spartan  Gamertag                B    M    A    KDA    Pts
+   Jefe     Sierra117               8    1    1   9.00    100
+   Palmer   CmdrPalmer              3    2    1   2.00     45
+   Thorne   GabeThorne              2    1    2   4.00     30
+   Grant    TedraG                  2    2    1   1.50     30
+--------------------------------------------------------------
+ EQUIPO AZUL                                 Puntos:       85
+   Spartan  Gamertag                B    M    A    KDA    Pts
+   Madsen   MadsenSnipes            2    4    0   0.50     30
+   DeMarco  MajesticLead            2    3    0   0.67     25
+   Hoya     AnthonyH                1    4    1   0.50     15
+   Novato   Recluta042              1    4    1   0.50     15
+--------------------------------------------------------------
+ Resultado: gana el equipo ROJO por 120 puntos
+==============================================================
+
+MVP de la partida: Jefe, con KDA de 9.00
+Novato termino en negativo. Diferencia: -3.00
+Promedio de bajas del equipo rojo: 3.75
+codigo de salida: 0

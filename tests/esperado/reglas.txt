@@ -1,0 +1,32 @@
+Precedencia 2 + 3 * 4 = 14.00
+Parentesis (2 + 3) * 4 = 20.00
+Residuo 17 % 5 = 2.00
+Negativo -(4 - 10) = 6.00
+Puntos de Palmer: 35.00
+Puntos del equipo rojo: 50.00
+Puntos del equipo azul: 25.00
+Palmer lleva al equipo rojo.
+Le faltan bajas para la racha de 5: 2.00
+Todos los spartans azules tienen al menos una baja.
+Puntos que le faltan al rojo para ganar: 50.00
+Bajas que le faltan al rojo para ganar: 5.00
+==============================================================
+ MARCADOR
+ Partida:  Slayer por equipos
+ Mapa:     Ragnarok
+ Meta:     100 puntos
+--------------------------------------------------------------
+ EQUIPO ROJO                                 Puntos:       50
+   Spartan  Gamertag                B    M    A    KDA    Pts
+   Palmer   CmdrPalmer              3    1    1   4.00     35
+   Grant    TedraG                  1    1    1   2.00     15
+--------------------------------------------------------------
+ EQUIPO AZUL                                 Puntos:       25
+   Spartan  Gamertag                B    M    A    KDA    Pts
+   Hoya     AnthonyH                1    2    1   1.00     15
+   Madsen   MadsenSnipes            1    2    0   0.50     10
+--------------------------------------------------------------
+ Partida en curso: va ganando el equipo ROJO por 25 puntos
+==============================================================
+
+codigo de salida: 0

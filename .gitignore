@@ -1,0 +1,8 @@
+build/
+spartan
+spartan.exe
+*.o
+~$*
+*.docx
+*.pdf
+figuras/

@@ -1,0 +1,37 @@
+Error semantico en la linea 9: el spartan 'Jefe' ya esta registrado
+Error semantico en la linea 10: el spartan 'Locke' no esta registrado
+Error semantico en la linea 11: el spartan 'Jefe' no puede darse de baja a si mismo
+Error semantico en la linea 12: fuego amigo: 'Jefe' y 'Palmer' son del mismo equipo
+Error semantico en la linea 13: 'Hoya' no puede asistir en una baja donde ya participa
+Error semantico en la linea 14: la meta de puntos debe ser mayor que cero (0)
+Error semantico en la linea 15: la variable 'bonus' no esta definida
+Error semantico en la linea 16: division entre cero
+Error lexico en la linea 17: caracter no reconocido '@'
+Error lexico en la linea 18: cadena sin cerrar: "Cadena sin cerrar                           # lexico: cadena sin cerrar
+Error sintactico en la linea 19: syntax error, unexpected ';' (cerca de ';')
+Error sintactico en la linea 20: syntax error, unexpected cadena, expecting arma (cerca de '"Magnum"')
+Error sintactico en la linea 21: syntax error, unexpected equipo, expecting cadena (cerca de 'equipo')
+Error sintactico en la linea 22: syntax error, unexpected ';' (cerca de ';')
+>> Fin de la partida: el equipo ROJO alcanzo la meta de 20 puntos
+Error semantico en la linea 25: la partida ya termino, no se pueden registrar mas bajas
+
+Se encontraron 15 error(es).
+==============================================================
+ MARCADOR
+ Partida:  Pruebas de error
+ Mapa:     Complex
+ Meta:     20 puntos
+--------------------------------------------------------------
+ EQUIPO ROJO                                 Puntos:       25
+   Spartan  Gamertag                B    M    A    KDA    Pts
+   Jefe     Sierra117               2    0    0   2.00     25
+   Palmer   CmdrPalmer              0    0    0   0.00      0
+--------------------------------------------------------------
+ EQUIPO AZUL                                 Puntos:        0
+   Spartan  Gamertag                B    M    A    KDA    Pts
+   Hoya     AnthonyH                0    2    0   0.00      0
+--------------------------------------------------------------
+ Resultado: gana el equipo ROJO por 25 puntos
+==============================================================
+
+codigo de salida: 1

@@ -1,0 +1,26 @@
+# Programa con errores a proposito para probar la deteccion y la recuperacion.
+partida "Pruebas de error" mapa "Complex";
+meta 20;
+
+spartan Jefe   "Sierra117"  equipo rojo;
+spartan Palmer "CmdrPalmer" equipo rojo;
+spartan Hoya   "AnthonyH"   equipo azul;
+
+spartan Jefe "Repetido" equipo azul;                 # semantico: spartan duplicado
+baja Jefe Locke arma "Magnum";                       # semantico: spartan no registrado
+baja Jefe Jefe arma "Granada de plasma";             # semantico: baja a si mismo
+baja Jefe Palmer arma "Rifle de asalto";             # semantico: fuego amigo
+baja Jefe Hoya arma "Magnum" asiste Hoya;            # semantico: asistente invalido
+meta 0;                                              # semantico: meta invalida
+mostrar bonus * 2;                                   # semantico: variable no definida
+mostrar 10 / 0;                                      # semantico: division entre cero
+baja Jefe Hoya arma "Magnum" @ cabeza;               # lexico: caracter no reconocido
+mostrar "Cadena sin cerrar                           # lexico: cadena sin cerrar
+;                                                    # (y por eso tambien sintactico)
+baja Jefe Hoya "Magnum";                             # sintactico: falta la palabra arma
+spartan Thorne equipo rojo;                          # sintactico: falta el gamertag
+mostrar 3 + ;                                        # sintactico: expresion incompleta
+
+baja Jefe Hoya arma "Magnum";                        # el interprete se recupera y esta baja cierra la partida
+baja Jefe Hoya arma "Magnum";                        # semantico: la partida ya termino
+marcador;

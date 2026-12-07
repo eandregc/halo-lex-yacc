@@ -1,0 +1,52 @@
+# Variables, expresiones aritmeticas y logicas, y condicionales anidadas.
+partida "Slayer por equipos" mapa "Ragnarok";
+
+# La meta y los puntos se calculan con expresiones.
+jugadores = 2;
+base = 25;
+meta base * jugadores * 2;
+puntos baja base / 5 * 2;
+puntos asistencia 10 / 2;
+puntos cabeza 0;
+
+mostrar "Precedencia 2 + 3 * 4 =", 2 + 3 * 4;
+mostrar "Parentesis (2 + 3) * 4 =", (2 + 3) * 4;
+mostrar "Residuo 17 % 5 =", 17 % 5;
+mostrar "Negativo -(4 - 10) =", -(4 - 10);
+
+spartan Palmer "CmdrPalmer" equipo rojo;
+spartan Grant  "TedraG"     equipo rojo;
+spartan Hoya   "AnthonyH"   equipo azul;
+spartan Madsen "MadsenSnipes" equipo azul;
+
+baja Palmer Hoya   arma "Magnum" cabeza;
+baja Palmer Madsen arma "Magnum" asiste Grant;
+baja Hoya   Grant  arma "Rifle de asalto";
+baja Palmer Hoya   arma "Cuerpo a cuerpo";
+baja Madsen Palmer arma "Rifle de francotirador" cabeza asiste Hoya;
+baja Grant  Madsen arma "Aguijoneador" asiste Palmer;
+
+# Con puntos cabeza 0 los tiros a la cabeza se cuentan pero no suman.
+mostrar "Puntos de Palmer:", puntos(Palmer);
+mostrar "Puntos del equipo rojo:", puntos(rojo);
+mostrar "Puntos del equipo azul:", puntos(azul);
+
+si (puntos(rojo) > puntos(azul) y no (muertes(Palmer) > bajas(Palmer))) {
+    mostrar "Palmer lleva al equipo rojo.";
+    si (racha(Palmer) >= 5) {
+        mostrar "Y ademas tiene Killing Spree.";
+    } sino {
+        mostrar "Le faltan bajas para la racha de 5:", 5 - racha(Palmer);
+    }
+}
+
+si (bajas(Hoya) == 0 o bajas(Madsen) == 0) {
+    mostrar "Algun spartan azul sigue sin bajas.";
+} sino {
+    mostrar "Todos los spartans azules tienen al menos una baja.";
+}
+
+faltan = 100 - puntos(rojo);
+mostrar "Puntos que le faltan al rojo para ganar:", faltan;
+mostrar "Bajas que le faltan al rojo para ganar:", faltan / 10;
+marcador;
